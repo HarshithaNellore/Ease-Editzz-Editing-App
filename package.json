@@ -5,15 +5,32 @@
   "main": "index.ts",
   "scripts": {
     "start": "expo start",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~54.0.23",
+    "@expo/vector-icons": "^15.0.3",
+    "@miblanchard/react-native-slider": "^2.6.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/slider": "5.0.1",
+    "expo": "^54.0.23",
+    "expo-av": "~16.0.7",
+    "expo-camera": "~17.0.9",
+    "expo-document-picker": "~14.0.7",
+    "expo-file-system": "^19.0.17",
+    "expo-image-picker": "~17.0.8",
     "expo-status-bar": "~3.0.8",
+    "expo-video": "~3.0.14",
+    "ffmpeg-kit-react-native": "^6.0.2",
+    "gl-react": "^5.2.0",
+    "gl-react-expo": "^5.2.1",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "react-native-gesture-handler": "~2.28.0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-video-processing": "^1.7.2"
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
